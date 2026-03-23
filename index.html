@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Dashboard</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+        }
+        .sidebar {
+            width: 200px;
+            height: 100vh;
+            background: #2c3e50;
+            color: white;
+            position: fixed;
+            padding: 20px;
+        }
+        .sidebar h2 {
+            text-align: center;
+        }
+        .sidebar a {
+            display: block;
+            color: white;
+            padding: 10px;
+            text-decoration: none;
+            margin: 5px 0;
+        }
+        .sidebar a:hover {
+            background: #34495e;
+        }
+        .main {
+            margin-left: 220px;
+            padding: 20px;
+        }
+        .header {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .cards {
+            display: flex;
+            gap: 20px;
+        }
+        .card {
+            flex: 1;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .card h3 {
+            margin: 0;
+            color: #555;
+        }
+        .card p {
+            font-size: 24px;
+            margin: 10px 0 0;
+            color: #2c3e50;
+        }
+    </style>
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>Dashboard</h2>
+    <a href="#">Home</a>
+    <a href="#">Analytics</a>
+    <a href="#">Users</a>
+    <a href="#">Settings</a>
+</div>
+
+<div class="main">
+    <div class="header">
+        <h1>Welcome, User 👋</h1>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Users</h3>
+            <p>120</p>
+        </div>
+        <div class="card">
+            <h3>Sales</h3>
+            <p>₹15,000</p>
+        </div>
+        <div class="card">
+            <h3>Orders</h3>
+            <p>320</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
